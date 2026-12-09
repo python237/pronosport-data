@@ -2,5 +2,9 @@
   "version": 1,
   "generatedAt": null,
   "picks": [],
-  "app": null
+  "app": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://python237.github.io/pronosport-data/app/pronosport-1.0.0.apk"
+  }
 }
