@@ -75,8 +75,8 @@
     }
   ],
   "app": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://raw.githubusercontent.com/python237/pronosport-data/main/app/pronosport-1.0.0.apk"
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "apkUrl": "https://raw.githubusercontent.com/python237/pronosport-data/main/app/pronosport-1.1.0.apk"
   }
 }
