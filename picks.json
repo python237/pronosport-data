@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T09:22:50.068Z",
-  "evening": "2026-12-14",
+  "generatedAt": "2026-12-15T01:21:28.723Z",
+  "evening": "2026-12-15",
   "picks": [
     {
-      "id": "2026-12-14/serie-a/atalanta-genoa",
-      "date": "2026-12-14",
+      "id": "2026-12-15/za-premiership/stellenbosch-fc-milford-fc",
+      "date": "2026-12-15",
       "time": "18:30",
-      "competition": "Serie A",
-      "home": "Atalanta",
-      "away": "Genoa",
+      "competition": "Premiership (Afrique du Sud)",
+      "home": "Stellenbosch FC",
+      "away": "Milford FC",
       "team": "home",
       "market": "win",
       "minOdds": 1.6,
-      "refOdds": 1.874,
-      "refBookmaker": "1xBet",
+      "refOdds": 2.13,
+      "refBookmaker": "betPawa",
       "rank": 1
     }
   ],
