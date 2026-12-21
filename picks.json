@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T01:39:52.401Z",
+  "generatedAt": "2026-12-21T22:30:19.749Z",
   "evening": "2026-12-21",
   "picks": [
     {
@@ -44,6 +44,67 @@
       "refOdds": 1.4,
       "refBookmaker": "1xBet",
       "rank": 3
+    },
+    {
+      "id": "2026-12-21/combo",
+      "date": "2026-12-21",
+      "time": "11:30",
+      "competition": "Combiné du soir",
+      "home": "Combiné",
+      "away": "5 matchs",
+      "team": "home",
+      "market": "combo",
+      "minOdds": 1,
+      "refOdds": 1.86,
+      "refBookmaker": null,
+      "rank": 4,
+      "legs": [
+        {
+          "date": "2026-12-21",
+          "time": "11:30",
+          "competition": "Azerbaidjan · Premyer Liqasi",
+          "home": "Imisli FK",
+          "away": "Sabah FA",
+          "team": "away",
+          "market": "win"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:45",
+          "competition": "Arabie Saoudite · Saudi Pro League",
+          "home": "Al Riyadh",
+          "away": "Al-Hilal Saudi FC",
+          "team": "away",
+          "market": "win"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:00",
+          "competition": "Allemagne · Bunesliga Women",
+          "home": "VfL Wolfsburg Fém.",
+          "away": "Union Berlin Fém.",
+          "team": "home",
+          "market": "win"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "19:45",
+          "competition": "Portugal · Primeira Liga",
+          "home": "Rio Ave",
+          "away": "Benfica",
+          "team": "away",
+          "market": "win"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "23:05",
+          "competition": "Jamaïque · Premier League",
+          "home": "Chapelton",
+          "away": "Montego Bay United",
+          "team": "away",
+          "market": "win"
+        }
+      ]
     }
   ],
   "app": {
