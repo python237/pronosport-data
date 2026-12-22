@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T01:47:49.012Z",
+  "generatedAt": "2026-12-22T10:45:40.032Z",
   "evening": "2026-12-22",
   "picks": [
     {
@@ -16,99 +16,6 @@
       "refOdds": 1.58,
       "refBookmaker": "betPawa",
       "rank": 1
-    },
-    {
-      "id": "2026-12-22/tops/taunton-town-frome-town/over",
-      "date": "2026-12-22",
-      "time": "20:45",
-      "competition": "Southern Premier League South d'Angleterre",
-      "home": "Taunton Town",
-      "away": "Frome Town",
-      "team": "home",
-      "market": "over",
-      "minOdds": 1.2,
-      "refOdds": 1.36,
-      "refBookmaker": "1xBet",
-      "rank": 2
-    },
-    {
-      "id": "2026-12-22/combo",
-      "date": "2026-12-22",
-      "time": "09:30",
-      "competition": "Combiné du soir",
-      "home": "Combiné",
-      "away": "7 matchs",
-      "team": "home",
-      "market": "combo",
-      "minOdds": 1,
-      "refOdds": 6.56,
-      "refBookmaker": null,
-      "rank": 3,
-      "legs": [
-        {
-          "date": "2026-12-22",
-          "time": "09:30",
-          "competition": "Indonésie · Liga 1",
-          "home": "Malut United FC",
-          "away": "PSS Sleman",
-          "team": "home",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "12:00",
-          "competition": "Viêt Nam · V.League 1",
-          "home": "Phu Dong",
-          "away": "Viettel",
-          "team": "home",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "13:00",
-          "competition": "Indonésie · Liga 1",
-          "home": "Persijap",
-          "away": "Persija",
-          "team": "away",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "13:00",
-          "competition": "Thaïlande · Thai Premier League",
-          "home": "True Bangkok United FC",
-          "away": "Leo Chiangrai United FC",
-          "team": "home",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "16:30",
-          "competition": "Oman · Professional League",
-          "home": "Al Musannah",
-          "away": "Al Seeb",
-          "team": "away",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:45",
-          "competition": "Portugal · Primeira Liga",
-          "home": "SC Braga",
-          "away": "Academico Viseu",
-          "team": "home",
-          "market": "win"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "21:45",
-          "competition": "Portugal · Primeira Liga",
-          "home": "Sporting CP",
-          "away": "Estoril",
-          "team": "home",
-          "market": "win"
-        }
-      ]
     }
   ],
   "app": {
