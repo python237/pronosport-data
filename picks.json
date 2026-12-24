@@ -1,8 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T02:24:37.951Z",
-  "evening": "2026-12-23",
-  "picks": [],
+  "generatedAt": "2026-12-24T00:37:06.382Z",
+  "evening": "2026-12-24",
+  "picks": [
+    {
+      "id": "2026-12-24/ae-pro-league/sharjah-scc-al-ain-scc",
+      "date": "2026-12-24",
+      "time": "16:35",
+      "competition": "Pro League (Émirats)",
+      "home": "Sharjah SCC",
+      "away": "Al Ain SCC",
+      "team": "away",
+      "market": "win",
+      "minOdds": 1.6,
+      "refOdds": 1.82,
+      "refBookmaker": "betPawa",
+      "rank": 1
+    }
+  ],
   "app": {
     "versionCode": 6,
     "versionName": "1.5.0",
