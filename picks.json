@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:37:06.382Z",
-  "evening": "2026-12-24",
+  "generatedAt": "2026-12-25T00:29:44.347Z",
+  "evening": "2026-12-25",
   "picks": [
     {
-      "id": "2026-12-24/ae-pro-league/sharjah-scc-al-ain-scc",
-      "date": "2026-12-24",
+      "id": "2026-12-25/ae-pro-league/shabab-al-ahli-dubai-al-wahda-abu-dhabi",
+      "date": "2026-12-25",
       "time": "16:35",
       "competition": "Pro League (Émirats)",
-      "home": "Sharjah SCC",
-      "away": "Al Ain SCC",
-      "team": "away",
+      "home": "Shabab Al Ahli Dubai",
+      "away": "Al Wahda Abu Dhabi",
+      "team": "home",
       "market": "win",
       "minOdds": 1.6,
-      "refOdds": 1.82,
+      "refOdds": 2.07,
       "refBookmaker": "betPawa",
       "rank": 1
     }
