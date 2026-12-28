@@ -1,23 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T03:16:00.334Z",
-  "evening": "2026-12-27",
-  "picks": [
-    {
-      "id": "2026-12-27/be-pro-league/gent-antwerp",
-      "date": "2026-12-27",
-      "time": "18:30",
-      "competition": "Pro League (Belgique)",
-      "home": "Gent",
-      "away": "Antwerp",
-      "team": "home",
-      "market": "twoup",
-      "minOdds": 1.6,
-      "refOdds": 1.63,
-      "refBookmaker": "1xBet",
-      "rank": 1
-    }
-  ],
+  "generatedAt": "2026-12-28T00:29:09.892Z",
+  "evening": "2026-12-28",
+  "picks": [],
   "app": {
     "versionCode": 6,
     "versionName": "1.5.0",
