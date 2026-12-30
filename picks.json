@@ -1,35 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:46:41.349Z",
-  "evening": "2026-12-29",
+  "generatedAt": "2026-12-30T01:02:48.576Z",
+  "evening": "2026-12-30",
   "picks": [
     {
-      "id": "2026-12-29/eng-championship/wrexham-blackburn",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "competition": "Championship (Angleterre)",
-      "home": "Wrexham",
-      "away": "Blackburn",
-      "team": "home",
-      "market": "twoup",
+      "id": "2026-12-30/epl/coventry-brentford",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "competition": "Premier League",
+      "home": "Coventry",
+      "away": "Brentford",
+      "team": "away",
+      "market": "win",
       "minOdds": 1.6,
-      "refOdds": 1.76,
+      "refOdds": 1.77,
       "refBookmaker": "1xBet",
       "rank": 1
-    },
-    {
-      "id": "2026-12-29/eng-championship/swansea-qpr",
-      "date": "2026-12-29",
-      "time": "20:45",
-      "competition": "Championship (Angleterre)",
-      "home": "Swansea",
-      "away": "QPR",
-      "team": "home",
-      "market": "dc",
-      "minOdds": 1.3,
-      "refOdds": 1.34,
-      "refBookmaker": "betPawa",
-      "rank": 2
     }
   ],
   "app": {
