@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T01:02:48.576Z",
-  "evening": "2026-12-30",
+  "generatedAt": "2026-12-31T00:39:42.419Z",
+  "evening": "2026-12-31",
   "picks": [
     {
-      "id": "2026-12-30/epl/coventry-brentford",
-      "date": "2026-12-30",
-      "time": "20:30",
-      "competition": "Premier League",
-      "home": "Coventry",
-      "away": "Brentford",
-      "team": "away",
-      "market": "win",
+      "id": "2026-12-31/saudi-pro/al-kholood-al-hazm",
+      "date": "2026-12-31",
+      "time": "16:10",
+      "competition": "Saudi Pro League",
+      "home": "Al Kholood",
+      "away": "Al Hazm",
+      "team": "home",
+      "market": "twoup",
       "minOdds": 1.6,
-      "refOdds": 1.77,
-      "refBookmaker": "1xBet",
+      "refOdds": 1.98,
+      "refBookmaker": "betPawa",
       "rank": 1
     }
   ],
